@@ -1,0 +1,262 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;    
+}
+:root{
+    --vermelhotopo: rgba(83, 24, 3, 1); /* e vermelho roda pé */
+    --vermelhohome: rgba(123, 52, 52, 1);
+    --mostardafogoebrasa : rgba(191, 110, 29, 1); /* e mostarda sobre nós*/
+    --titulocardapio : rgba(153, 29, 29, 1);
+    --cinzacardapio :rgba(105, 105, 113, 1);
+    --cinzaevento : rgba(71, 71, 80, 1);
+    --amarelooo:rgba(243, 202, 102, 1);
+    --amarelo:rgba(215, 134, 54, 1);
+}
+.container{
+    margin: 0 auto;
+    
+}
+#topo{
+min-height: 513px;
+padding: 20px 10px;
+background-color:var(--vermelhotopo);
+overflow: hidden;
+
+}
+#topocarnes{
+   margin-left: 200px;
+   top: -20px;
+}
+#topotext{
+    display: inline;
+    margin-bottom: 100px;
+    margin-left: 100px;
+}
+.imagens{
+    display: flex;
+}
+.grid-topo{
+    display: flex;
+  }
+  h1{
+  margin-left: 150px;
+  margin-right: 350px;
+  padding: 10px;
+
+  }
+#menu-topo{
+    background-color:none;
+    padding: 10px;
+    justify-items: left;
+}
+ul {
+    
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;              
+    justify-content: space-between;  
+    gap: 15px;
+  }
+
+li {
+    margin: 0 15px;
+    color:white;
+  }
+.cor {
+    color: white;
+    display: block;
+    padding: 10px 10px;
+    font-weight: bold;
+    font-family: "Lugrasimo";
+     font-weight: 100;
+     font-size: 20px;
+     text-decoration: underline;
+     text-decoration-thickness: 1px;  
+    padding-bottom: 5px;
+
+  }
+
+ .cor:hover{
+    background-color: var(--vermelhohome);
+    color: var(--amarelooo);
+  }
+
+span{
+    color:var(--amarelooo);
+}
+#atual{
+      background-color: var(--vermelhohome);
+     color: var(--amarelooo);
+}
+#cardapio .pratos{
+    display: grid;
+     margin:0px;
+     grid-template-columns: repeat(2,1fr);
+     grid-template-rows: repeat(2,1fr);
+    gap: 10px;
+
+}
+.cardapio h3{
+    font-family:"Luckiest Guy" ;
+    font-size: 48px;
+    color: var(--titulocardapio);
+    padding:30px;
+}
+.pratos{
+    min-height: 1200px;
+    background-color: var(--cinzacardapio);
+}
+
+.pratos h3{
+    
+    font-family:"Luckiest Guy" ;
+    font-size: 48px;
+    color: var(--titulocardapio);
+    padding:30px;
+}
+#lala{
+   text-align: right;
+   margin-right: 215px;
+}
+#descricao{
+    font-size: 24px;
+    text-align: center;
+     margin-right: 200px;
+     margin-left: 200px;
+}
+#bu{
+    margin-right: 100px;
+}
+#carnetit{
+    margin-left: 50px;
+}
+.maisimagem{
+    padding-top: 50px;
+    margin:10px;
+     justify-content: center;
+}
+.mtimagem{
+    padding-top: 62px;
+    margin:10px;
+    margin-left: 180px
+}
+#ii{
+    margin-left: 20.5px;
+    
+}
+.outraclass{
+    margin-top: 10px;
+     margin-left: 180px;
+}
+#xx{
+ padding-top: 10px;
+}
+
+#porr{
+     min-height: 1200px;
+    background-color: var(--cinzacardapio);
+}
+#cardap .amaisp{
+display: grid;
+     margin:0px;
+     grid-template-columns: repeat(2,1fr);
+     grid-template-rows: repeat(1,1fr);
+    gap: 10px;
+}
+h3{
+    font-family: "Luckiest Guy";
+    font-size:48px ;
+    color: var(--titulocardapio);
+    padding:30px;
+}
+p{
+    color:black;
+    text-decoration:none ;
+    display:flex;
+    font-family: "lora";
+    font-size: 24px;
+    text-align: center;
+    margin-right: 200px;
+     margin-left: 200px;
+}
+#ei{
+margin-left: 45px;
+}
+
+#eo{
+    margin-right: 100px;
+}
+q{
+    display: grid;
+    grid-column:2/3 ;
+    grid-row: 5/6;
+}
+
+#rodape{
+    display:flex;
+    background-color: var(--vermelhotopo);
+    min-height: 306px;
+   background-image: url(ImagemSB/img\ carnes\ final.png);
+   background-repeat: no-repeat;
+   background-position: bottom right;
+   
+}
+#rodape .container{
+    display: flex;
+  justify-content: center; 
+  align-items: center;     
+      
+}
+#log {
+  display: flex;
+  align-items: center;
+}
+
+#log img {
+    min-height: 250px;
+  height: 216px;
+  margin-right: 0px;
+}
+
+#redes {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin-left: -300px;
+  margin-right: 1000px;
+}
+/*
+#rodape{
+    display:flex;
+    background-color: var(--vermelhotopo);
+    min-height: 306px;
+   background-image: url(ImagemSB/img\ carnes\ final.png);
+   background-repeat: no-repeat;
+   background-position: bottom right;
+   
+}
+#rodape .container{
+    display: flex;
+  justify-content: center; 
+  align-items: center;     
+       
+}
+#log {
+  
+  display: flex;
+  align-items: center;
+}
+
+#log img {
+  min-height: 250px;
+  height: 216px;
+  margin-left: 10px;
+}
+
+#redes {
+  display: flex;
+  align-items: center;
+  margin-right: 1000px;
+}*/

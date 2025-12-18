@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title> Fogo e Brasa-Formulário</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="eventos.css">
+  <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lugrasimo&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Lugrasimo&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mooli&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Mooli&display=swap" rel="stylesheet">
+</head>
+<body>
+ <header id="topo">
+        <div Class="container grid-topo">
+            <h1><a href="index.html"> <img src="ImagemSB/Logo2.png"> </a></h1>
+            <nav id ="menu-topo">
+                <ul style="list-style-type: none;">
+                    <li><a class="cor"  href="index.html">Home</a></li>
+                    <li><a class="cor" href="buffet.html">Buffet</a></li>
+                    <li><a class="cor"id="atual" href="eventos.html">Eventos</a></li>
+                    <li><a class="cor" href="sobrenos.html">Sobre nós</a></li>
+                    <li><a class="cor" href="contatos.html">Contatos</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <div class="imagens container">
+            <img id="topotext"src="ImagemSB/Tudojuntotopo(1).png">
+            <img id="topocarnes" src="ImagemSB/Component 1.png"> 
+        </div>
+    </header>
+  <div class="form-container">
+    <h2>Reserva de Evento</h2>
+    <form>
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome"  placeholder="Seu Nome">
+
+      <label for="telefone">Telefone</label>
+      <input type="text" id="telefone" name="telefone"  placeholder="(+55) (DDD) XXXXX-XXXX">
+
+      <label for="evento">Tipo de Evento</label>
+      <select id="evento" name="evento">
+        <option>Mini Wedding</option>
+        <option>Aniversário</option>
+        <option>Casamento</option>
+        <option>Evento Corporativo</option>
+        <option>Reuniões de amigos</option>
+      </select>
+
+      <label for="data">Data do Evento</label>
+      <input type="text" id="data" name="data" placeholder="DD/MM/AAAA">
+
+      <label for="convidados">Nº de Convidados</label>
+      <input type="text" id="convidados" name="convidados"  placeholder="N° de convidados pro seu evento">
+
+      <label for="mensagem">Observações</label>
+      <textarea id="mensagem" name="mensagem"  placeholder="Observações aqui"></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+<footer id="rodape">
+        <div class="container">
+            <article>
+            <h1 id="log"><a href="index.html"> <img src="ImagemSB/Logo2.png"></a></h1>
+        </article>
+            <div id="redes">
+                <a href=""> <img src="ImagemSB/instagram icone.png"> </a>
+                <a href=""> <img src="ImagemSB/facebook icone.png "></a>
+                <a href=""> <img src="ImagemSB/whatzapp icone.png"> </a>
+              
+            </div>  
+        </div>
+    </footer>
+
+</body>
+
+</html>

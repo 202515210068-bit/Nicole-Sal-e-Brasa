@@ -1,0 +1,996 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;    
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+:root{
+    --vermelhotopo: rgba(83, 24, 3, 1); 
+    --vermelhohome: rgba(123, 52, 52, 1);
+    --mostardafogoebrasa : rgba(191, 110, 29, 1); 
+    --titulocardapio : rgba(153, 29, 29, 1);
+    --cinzacardapio :rgba(105, 105, 113, 1);
+    --cinzaevento : rgba(71, 71, 80, 1);
+    --amarelooo:rgba(243, 202, 102, 1);
+    --amarelo:rgba(215, 134, 54, 1);
+}
+.container{
+    
+    margin: 0 auto;
+
+}
+#topo{
+min-height: 513px;
+padding: 20px 10px;
+background-color:var(--vermelhotopo);
+overflow: hidden;
+
+}
+#topocarnes{
+    max-width: 700px;
+  max-height: 700px;
+   margin-left: 200px;
+   top: -20px;
+}
+#topotext{
+  max-width: 700px;
+  max-height: 700px;
+    display: inline;
+    margin-bottom: 100px;
+    margin-left:  50px;
+}
+.imagens{
+    display: flex;
+}
+.grid-topo{
+    display: flex;
+  }
+  h1{
+  font-size: 100px;
+  margin-left: 100px;
+  margin-right: 80px;
+
+  }
+#menu-topo{
+    background-color:none;
+    padding: 10px;
+    justify-items: left;
+}
+ul {
+    
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;              
+    justify-content: space-between;  
+    gap: 15px;
+  }
+
+li {
+    margin: 0 15px;
+    color:white;
+  }
+.cor {
+    color: white;
+    display: block;
+    padding: 10px 10px;
+    font-weight: bold;
+    font-family: "Lugrasimo";
+     font-weight: 100;
+     font-size: 20px;
+     text-decoration: underline;
+     text-decoration-thickness: 1px;  
+    padding-bottom: 5px;
+
+  }
+
+ .cor:hover{
+    background-color: var(--vermelhohome);
+    color: var(--amarelooo);
+  }
+
+span{
+    color:var(--amarelooo);
+}
+#atual{
+      background-color: var(--vermelhohome);
+     color: var(--amarelooo);
+}
+#containe.container{
+    min-height: 370px;
+    background-color: var(--mostardafogoebrasa);
+    padding: 20px 10px;
+}
+#Au{
+    text-align: center; 
+    font-family:"Lugrasimo";
+    font-weight: 49;
+    font-size: 36px;
+    background-color: var(--amarelo);
+    border-radius: 999px;
+    padding: 10px 0px;
+   width: fit-content;
+   margin: 0 auto;
+
+}
+#info .sobrenos{
+    display: grid;
+    margin:0px;
+    grid-template-columns: repeat(3,1fr);
+   
+
+}
+.sobrenos p{
+    font-family: "lugrasimo";
+    padding: 40px;
+ text-align: center;
+ margin: 10px;
+}
+.sobrenos a{
+    color:rgba(230, 148, 65, 1);
+    
+}
+.sobrenos p a:hover{
+color:var(--amarelo);
+background-color: var(--vermelhohome);
+padding: 4px;
+border-radius: 70px;
+text-decoration: none;
+
+}
+#vaca{
+    margin-top: 80px;
+    margin-left: 260px;
+    
+}
+#vac{
+    text-align: center;
+    font-family: "lugrasimo";
+     font-size: 20px;
+     font-weight: 49;
+    margin-left: 130px;
+    
+}
+#cardapio .pratos{
+    display: grid;
+     margin:0px;
+     grid-template-columns: repeat(2,1fr);
+     grid-template-rows: repeat(2,1fr);
+    gap: 10px;
+
+}
+.pratos{
+    min-height: 1200px;
+    background-color: var(--cinzacardapio);
+}
+.pratos > article p a{
+    color:black;
+    text-decoration:none ;
+    display:flex;
+    font-family: "lora";
+    font-size: 24px;
+   
+}
+.pratos > article p a:hover{
+    color: black;
+    text-decoration: underline;
+}
+.pratos h3{
+    
+    font-family:"Luckiest Guy" ;
+    font-size: 48px;
+    color: var(--titulocardapio);
+    padding:30px;
+}
+#lala{
+   text-align: right;
+   margin-right: 215px;
+}
+#descricao{
+    text-align: center;
+     margin-right: 200px;
+     margin-left: 200px;
+}
+#bu{
+    margin-right: 100px;
+}
+#carnetit{
+    margin-left: 50px;
+}
+.maisimagem{
+    padding-top: 50px;
+    margin:10px;
+     justify-content: center;
+}
+.mtimagem{
+  max-width: 586px;
+    padding-top: 62px;
+    margin:10px;
+    margin-left: 100px
+}
+#ii{
+    margin-left: 20px;
+   
+}
+.outraclass{
+  max-width: 170px;
+    margin-top: 10px;
+     margin-left: 100px;
+}
+#xx{
+ padding-top: 10px;
+}
+.container #espaçosreservados{
+    background-color: var(--cinzaevento);
+    background-repeat: no-repeat;
+    margin-right: 100px;
+}
+#imgreserva{
+      background-image: url("ImagemSB/Espaços\ Reservados.png"); 
+      
+
+}
+#reservas{
+    min-height: 540px;
+    background-color: var(--cinzaevento);
+    padding: 20px 10px;
+}
+
+#container p{
+font-family: "Mooli";
+color:white;
+font-size: 22px;
+margin-left: 30px;
+margin-top: 100px;
+}
+#container p a{
+    font-family: "mooli";
+    font-weight: 400;
+     display: inline;
+     width: fit-content;
+    margin:0 auto;
+    margin-top: 50px;
+    text-align: center;
+    font-family: "mooli";
+    font-size: 20px;
+    color:var(--amarelooo);
+    background-color: var(--vermelhohome);
+    border-radius: 10px;
+    text-decoration: none;
+    display: flex;
+      justify-content: center; 
+      align-items: center;       
+}
+#container p a:hover{
+    text-decoration: underline;
+}
+#rodape{
+    display:flex;
+    background-color: var(--vermelhotopo);
+    min-height: 316px;
+   background-image: url(ImagemSB/img\ carnes\ final.png);
+   background-repeat: no-repeat;
+   background-position: bottom right;
+   
+}
+#rodape .container{
+    display: flex;
+  justify-content: center; 
+  align-items: center;     
+      
+}
+#log {
+  display: flex;
+  align-items: center;
+}
+
+#log img {
+    min-height: 250px;
+    min-width: 300px;
+  margin: 0;
+}
+h1#log{
+  margin: 0;
+  padding: 0;
+}
+#redes a img {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-left: 100px;
+  margin-right: 0px;
+}
+#redes{
+  display: flex;
+  gap: 0px;
+  align-items: center;
+  margin: 0px;
+  margin-right: 0px;
+}
+div#redes{
+  margin:0;
+  margin-right: 900px;
+}
+#log a img{
+    min-height: 250px;
+    min-width: 300px;
+  margin: 0;
+margin-right: 0px;
+margin-left: 30px;
+}
+@media (max-width: 1024px){
+  body, main, section, header, footer {
+    width: 100vw;
+    overflow-x: hidden;
+
+  }
+  #bu{
+    font-size: 10px;
+  }
+  .outraclass{
+     margin: 0 0 0 0;
+    padding: 0 0 0;
+    max-width: 200px;
+    margin-left:30px ;
+  }
+  #ii{
+     margin: 0 0 0 0;
+    padding: 0 0 0;
+    max-width: 200px;
+    
+  }
+.pratos > article p a{
+    color:black;
+    text-decoration:none ;
+    display:flex;
+    align-items: center;
+    margin-top: 30px;
+    font-family: "lora";
+    font-size: 20px;
+  } #descricao{
+      text-align: center;
+     margin-right: 50px;
+     margin-left: 50px;
+    font-size: 10px;
+  }
+.sobrenos p{
+  font-size: 15px;
+    font-family: "lugrasimo";
+    padding: 5px;
+ text-align: center;
+ margin: 5px;
+}
+  .maisimagem{
+    margin: 0 0 0 0;
+    padding: 0 0 0;
+    max-width: 480px;
+    margin-top: 100px;
+  }
+  #xx{
+    margin: 0 0 0 0;
+    padding: 0 0 0;
+    max-width: 157px;
+  }
+  .mtimagem{
+    margin: 0 0 0 0;
+    padding: 0 0 0;
+    max-width: 458px;
+    margin-left: 30px;
+    margin-top: 82px;
+  }
+  #carnetit{
+    font-size: 50px;
+    margin: 0;
+    padding: 0 0 0;
+     margin-top: 20px;
+    margin-left: 100px;
+  }
+  #lala{
+    
+    font-size: 50px;
+    margin: 0;
+    margin-top: 20px;
+    margin-right: 100px;
+    padding: 0 0 0;
+  }
+ 
+  #homem{
+    margin-top: 130px;
+    max-width: 350px;
+  }
+  #vaca{
+    
+    max-width: 130px;
+   margin :0;
+   margin-top: 110px;
+   margin-left: 100px;
+  }
+  #vac{
+    margin:0;
+    padding:0;
+  }
+p{
+  font-size: 10px;
+  margin:0 0 0 0;
+  padding:0 0 0 0;
+  border:0;
+}
+#topo{
+min-height: 513px;
+padding: 20px 10px;
+background-color:var(--vermelhotopo);
+overflow: hidden;
+
+}
+#topocarnes{
+  max-width: 400px;
+   margin-left: 200px;
+   top: 0px;
+}
+#topotext{
+  max-width: 400px;
+    display: inline;
+    margin: 0px;
+}
+.imagens{
+    display: flex;
+}
+.grid-topo{
+    display: flex;
+  }
+  h1{
+  margin-left: 0px;
+  margin-right: 0px;
+  padding: 0px;
+
+  }
+#menu-topo{
+    background-color:none;
+    padding: 10px;
+    justify-items: left;
+}
+ul {
+    width: 300px;
+  margin: 0 auto;
+    list-style: none;
+    margin-left: 35px;
+    padding: 0px;
+    display: flex;              
+    justify-content: space-between;  
+    gap: 15px;
+  }
+
+li {
+    margin: 0 15px;
+    color:white;
+  }
+.cor {
+    color: white;
+    display: block;
+    padding: 10px 10px;
+    font-weight: bold;
+    font-family: "Lugrasimo";
+     font-weight: 100;
+     font-size: 20px;
+     text-decoration: underline;
+     text-decoration-thickness: 1px;  
+    padding-bottom: 5px;
+
+  }
+
+ .cor:hover{
+    background-color: var(--vermelhohome);
+    color: var(--amarelooo);
+  }
+
+span{
+    color:var(--amarelooo);
+}
+#atual{
+      background-color: var(--vermelhohome);
+     color: var(--amarelooo);
+     max-width: 100px;
+    }
+#rodape{
+    display:flex;
+    background-color: var(--vermelhotopo);
+    min-height: 350px;
+   background-image: url(ImagemSB/img\ carnes\ final.png);
+   background-repeat: no-repeat;
+   background-position: bottom right;
+   background-size: 300px 250px;
+   
+}
+  #rodape .container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    
+  }
+
+ #log { 
+    display: flex;
+    justify-content: center;
+  }
+  #log a img{
+    min-height: 200px;
+    min-width: 250px;
+  margin: 0;
+margin-right: 100px;
+margin-left: -300px;
+}
+div#redes{
+  
+  margin: 0 0px 0 0px;
+}
+
+ #redes {
+             
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+   
+    margin: 0 0 0 10px;
+  }
+
+  #redes a img {
+  display: flex;
+  gap: 0px;
+  align-items: center;
+  margin-left: 0px;
+  margin-right: 10px;
+}
+#rodape .container {
+  margin: 0px;
+}
+#container p{
+  font-size: 18px;
+}
+body, main, section, header, footer {
+    width: 100vw;
+    overflow-x: hidden;
+
+  }
+}
+@media (max-width: 768px) {
+
+body, main, section, header, footer {
+    width: 100vw;
+    overflow-x: hidden;
+
+  }
+  #bu{
+    font-size: 10px;
+  }
+  .outraclass{
+     margin: 0 0 0 0;
+    padding: 0 0 0;
+    max-width: 113px;
+    margin-left:30px ;
+  }
+  #ii{
+     margin: 0 0 0 0;
+    padding: 0 0 0;
+    max-width: 113px;
+    
+  }
+  
+.pratos > article p a{
+    color:black;
+    text-decoration:none ;
+    display:flex;
+    align-items: center;
+    margin-top: 30px;
+    font-family: "lora";
+    font-size: 18px;
+  } #descricao{
+      text-align: center;
+     margin-right: 50px;
+     margin-left: 50px;
+    font-size: 10px;
+  }
+.sobrenos p{
+  font-size: 12px;
+    font-family: "lugrasimo";
+    padding: 5px;
+ text-align: center;
+ margin: 5px;
+}
+  .maisimagem{
+    margin: 0 0 0 0;
+    padding: 0 0 0;
+    max-width: 347px;
+    margin-top: 100px;
+  }
+  #xx{
+    margin: 0 0 0 0;
+    padding: 0 0 0;
+    max-width: 113px;
+  }
+  .mtimagem{
+    margin: 0 0 0 0;
+    padding: 0 0 0;
+    max-width: 347px;
+    margin-left: 30px;
+    margin-top: 82px;
+  }
+  #carnetit{
+    font-size: 45px;
+    margin: 0;
+    padding: 0 0 0;
+     margin-top: 20px;
+    margin-left: 100px;
+  }
+  #lala{
+    
+    font-size: 45px;
+    margin: 0;
+    margin-top: 20px;
+    margin-right: 100px;
+    padding: 0 0 0;
+  }
+ 
+img#homem{
+    margin-top: 130px;
+    max-width: 250px;
+  }
+  #vaca{
+    
+    max-width: 100px;
+   margin :0;
+   margin-top: 100px;
+   margin-left: 75px;
+  }
+ h4#vac{
+    font-size: 15px;
+    margin:0;
+    padding:0;
+  }
+p{
+  font-size: 10px;
+  margin:0 0 0 0;
+  padding:0 0 0 0;
+  border:0;
+}
+#topo{
+min-height: 313px;
+padding: 20px 10px;
+background-color:var(--vermelhotopo);
+overflow: hidden;
+
+}
+#topocarnes{
+  max-width: 350px;
+   margin-left: 8px;
+   top: 0px;
+}
+#topotext{
+  max-width: 400px;
+    display: inline;
+    margin: 0px;
+}
+.imagens{
+    display: flex;
+}
+.grid-topo{
+    display: flex;
+  }
+  h1{
+  margin-left: 0px;
+  margin-right: 0px;
+  padding: 0px;
+
+  }
+  h3#Au{
+    font-size: 18px;
+  }
+#menu-topo{
+    background-color:none;
+    padding: 10px;
+    justify-items: left;
+}
+ul {
+    width: 300px;
+  margin: 0 0 0 0;
+    list-style: none;
+    margin-left: 5px;
+    padding: 0px;
+    display: flex;              
+    justify-content: space-between;  
+    gap: 5px;
+  }
+
+li {
+  font-size: 10px;
+    margin: 0px;
+    color:white;
+  }
+  a.cor{
+    font-size: 20px;
+  }
+.cor {
+    color: white;
+    display: block;
+    padding: 10px 10px;
+    font-weight: bold;
+    font-family: "Lugrasimo";
+     font-weight: 100;
+     font-size: 20px;
+     text-decoration: underline;
+     text-decoration-thickness: 1px;  
+    padding-bottom: 5px;
+
+  }
+
+ .cor:hover{
+    background-color: var(--vermelhohome);
+    color: var(--amarelooo);
+  }
+
+span{
+    color:var(--amarelooo);
+}
+#atual{
+      background-color: var(--vermelhohome);
+     color: var(--amarelooo);
+    
+    }
+#rodape{
+    display:flex;
+    background-color: var(--vermelhotopo);
+    max-height: 300px;
+   background-image: url(ImagemSB/img\ carnes\ final.png);
+   background-repeat: no-repeat;
+   background-position: bottom right;
+   background-size: 280px 220px;
+   
+}
+  #rodape .container{
+
+    display: flex;
+  justify-content: center; 
+  align-items: center;   
+
+    overflow-x: hidden;  }
+
+
+#log {
+  display: flex;
+  align-items: center;
+}
+
+#log img {
+    max-width: 50px;
+  max-height: 50px;
+  margin-right: 0px;
+  margin-right: 100px;
+}
+
+#redes {
+   max-width: 200px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  
+  margin-left: 10px;
+  margin-right: 630px;
+}
+#redes a img {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin-left: 0px;
+  margin-right: 60px;
+}
+#log a img{
+    min-height: 200px;
+    min-width: 200px;
+  margin: 0;
+margin-right: 38px;
+margin-left: -180px;
+}
+div#redes{
+  margin-right: 300px;
+  margin: 0 100px 0 10px;
+}
+#container p{
+  font-size: 18px;
+}
+body, main, section, header, footer {
+ 
+    overflow-x: hidden;
+
+  }
+}
+@media (max-width: 425px) {
+
+    body, main, section, header, footer {
+        overflow-x: hidden;
+    }
+    h1 a img {
+       max-width: 250px; 
+     margin-left: 80px;
+
+      }
+      .containergrid-topo{
+        display:flex;
+        width: 100%;
+       height: 100px;
+       background-repeat: no-repeat;
+        background-position: top right; 
+        background-size: 100px 100px;
+        background-image: url(ImagemSB/botão\ menuverdade.png);
+      }
+    a.cor { 
+      
+      font-size: 3px; 
+      margin: 0;
+       padding: 0; }
+
+    img#topocarnes {
+       max-width:200px;
+        margin: 0; }
+
+    img#topotext { 
+      max-width: 200px;
+       margin: 0; }
+#menu-topo ul{
+  display: none;
+}
+
+    #info .sobrenos {
+       
+        display: flex;
+        flex-direction: column; 
+        width: 100%; 
+    }
+
+    .sobrenos p {
+        order: 1; 
+        font-size: 14px; 
+        margin: 10px auto; 
+        padding: 10px; 
+        text-align: center;
+        width: 90%;
+        float: none; 
+    }
+    #info .sobrenos article:nth-child(1),
+    #info .sobrenos article:nth-child(3) {
+        order: 2; 
+        display: inline-block; 
+        vertical-align: top;
+        margin: 0;
+        padding: 0;
+        float: none;
+    }
+
+ 
+    #info .sobrenos article:nth-child(1) {
+        width: 35%;
+        max-width: 150px;
+        text-align: center; 
+        float: left; 
+    }
+    img#vaca {
+        margin: 0 auto; 
+        max-width: 50px; 
+        display: block;
+    }
+    h4#vac {
+        font-size: 10px; 
+        margin: 5px 0 0 0;
+        text-align: center;
+        width: 100%;
+        margin-left: 0; 
+    }
+    #info .sobrenos article:nth-child(3) {
+        width: 65%; 
+        max-width: 250px;
+        text-align: center; 
+        float: right; 
+    }
+    img#homem {
+        margin: 0 auto; 
+        max-width: 100%; 
+        height: auto;
+        display: block;
+    }
+
+    #info .sobrenos::after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+    
+    #cardapio .pratos {
+        clear: both;
+        display: flex;
+        flex-direction: column;
+        min-height: auto;
+        padding: 10px;
+        width: 100%;
+    }
+    .pratos > article { width: 100%; margin-bottom: 20px; }
+    #cardapio .pratos > article:nth-child(1) { order: 1; }
+    #cardapio .pratos > article:nth-child(2) { order: 2; }
+    #cardapio .pratos > article:nth-child(3) { order: 4; }
+    #cardapio .pratos > article:nth-child(4) { order: 3; }
+    #carnetit, #lala {
+        font-size: 35px;
+         margin: 0;
+          text-align: left; 
+          padding: 10px 0;
+           margin-left: 30px;
+    }
+    #descricao a {
+        text-align: center; 
+        font-size: 20px; 
+        margin: 10px auto;
+         max-width: 90%; 
+         display: block;
+    }
+    .pratos > article:nth-child(2), .pratos > article:nth-child(3) {
+        display: flex; 
+        flex-wrap: wrap; 
+        justify-content: center;
+         align-items: flex-start;
+    }
+    .maisimagem, .mtimagem {
+        max-width: 350px;
+         height: auto;
+          margin: 10px auto; 
+          display: block;
+    }
+    .outraclass { 
+      max-width: 27%; 
+      margin: 5px; }
+    img#xx.maisimagem {
+       max-width: 27%;
+        margin: 5px; }
+    img#ii.outraclass { 
+      max-width: 27%;
+       margin: 5px; }
+    a#bu { 
+      margin-right: 0; }
+    #reservas p { 
+      font-size: 15px;
+       margin: 0;
+        margin-top: 50px; }
+    
+    
+        
+    #rodape {
+        display:flex;
+       background-color: var(--vermelhotopo); 
+       max-height: 300px;
+        background-image: url(ImagemSB/img\ carnes\ final.png); background-repeat: no-repeat;
+        background-position: bottom right; 
+        background-size: 170px 140px;
+    }
+    #log a img {
+        min-height: 120px; 
+        min-width: 120px;
+         margin: 0; 
+         margin-top: 190px;
+          margin-left: -80px;
+    }
+    #redes {
+        max-width: 90px;
+         display: flex;
+          gap: 5px;
+           align-items: center;
+            margin-top: 190px;
+    }
+    #redes a img {
+        display: flex; 
+ gap: 0px;
+ align-items: center ;
+ margin-left: 10px;
+ margin-right:0px;
+   margin-top: 190px;
+    }
+}

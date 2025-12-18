@@ -1,0 +1,184 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;    
+}
+:root{
+    --vermelhotopo: rgba(83, 24, 3, 1); /* e vermelho roda pé */
+    --vermelhohome: rgba(123, 52, 52, 1);
+    --mostardafogoebrasa : rgba(191, 110, 29, 1); /* e mostarda sobre nós*/
+    --titulocardapio : rgba(153, 29, 29, 1);
+    --cinzacardapio :rgba(105, 105, 113, 1);
+    --cinzaevento : rgba(71, 71, 80, 1);
+    --amarelooo:rgba(243, 202, 102, 1);
+    --amarelo:rgba(215, 134, 54, 1);
+}
+.container{
+    margin: 0 auto;
+}
+#topo{
+min-height: 513px;
+padding: 20px 10px;
+background-color:var(--vermelhotopo);
+overflow: hidden;
+}
+#topocarnes{
+   margin-left: 200px;
+   top: -20px;
+}
+#topotext{
+    display: inline;
+    margin-bottom: 100px;
+    margin-left: 100px;
+}
+.imagens{
+    display: flex;
+}
+.grid-topo{
+    display: flex;
+  }
+  h1{
+  margin-left: 150px;
+  margin-right: 350px;
+  padding: 10px;
+
+  }
+#menu-topo{
+    background-color:none;
+    padding: 10px;
+    justify-items: left;
+}
+ul {
+    
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;              
+    justify-content: space-between;  
+    gap: 15px;
+  }
+
+li {
+    margin: 0 15px;
+    color:white;
+  }
+.cor {
+    color: white;
+    display: block;
+    padding: 10px 10px;
+    font-weight: bold;
+    font-family: "Lugrasimo";
+     font-weight: 100;
+     font-size: 20px;
+     text-decoration: underline;
+     text-decoration-thickness: 1px;  
+    padding-bottom: 5px;
+
+  }
+
+ .cor:hover{
+    background-color: var(--vermelhohome);
+    color: var(--amarelooo);
+  }
+
+span{
+    color:var(--amarelooo);
+}
+#atual{
+      background-color: var(--vermelhohome);
+     color: var(--amarelooo);
+}
+body {
+  font-family: "lora";
+  background-color: var(--cinzaevento);
+
+}
+#evento{
+    font-family: "lora";
+}
+data{
+    font-family: "lora";
+}
+.form-container {
+  max-width: 500px;
+  margin: 20px auto;
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  font-family: "lugrasimo";
+  text-align: center;
+  color: var(--mostardafogoebrasa);
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea {
+  resize: vertical;
+  height: 100px;
+   
+}
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: var(--mostardafogoebrasa);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: var(--amarelo);
+}
+#rodape{
+    display:flex;
+    background-color: var(--vermelhotopo);
+    min-height: 306px;
+   background-image: url(ImagemSB/img\ carnes\ final.png);
+   background-repeat: no-repeat;
+   background-position: bottom right;
+   
+}
+#rodape .container{
+    display: flex;
+  justify-content: center; 
+  align-items: center;     
+      
+}
+#log {
+  display: flex;
+  align-items: center;
+}
+
+#log img {
+    min-height: 250px;
+  height: 216px;
+  margin-right: 0px;
+}
+
+#redes {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin-left: -300px;
+  margin-right: 1000px;
+}
